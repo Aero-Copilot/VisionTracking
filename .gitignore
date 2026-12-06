@@ -1,0 +1,60 @@
+# 环境变量与密钥
+.env
+.env.local
+*.key
+
+# 根目录文档：清单 / 方案 / 手册 / 契约 / 模板
+/*.md
+!/README.md
+!/功能说明.md
+/*.html
+/*.pptx
+/*.pptd
+
+# 物料：图片 / 视频 / 3D / CAD / 示意图 / 演示工程
+/assets/
+/diagrams/
+/stl/
+/cad/
+/render3d/
+/tools/
+assets/hero/cand/
+assets/hero/cand2/
+
+# 备份与临时文件
+*.bak
+*.bak-*
+*.orig
+*.tmp
+*.log
+*.swp
+.DS_Store
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# 运行产物与临时目录
+/vision/out/
+/uploads/
+node_modules/
+
+# Python 3.10 解释器（100MB+，用户自己解压）
+/python310/
+
+# Vicon SDK 临时解压目录（只留 vicon_dssdk 子目录供本地使用）
+/vicon_dssdk/
+/sdk_*/
+/msi_extract/
+
+# 发布包 & 临时验证
+*.zip
+_verify_*/
+

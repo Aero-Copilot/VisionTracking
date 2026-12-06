@@ -1,0 +1,282 @@
+[
+  {
+    "index": 0,
+    "name": "Vero v2.2 (2148283)",
+    "camera_id": 2148283,
+    "position_m": {
+      "x": -3.9547,
+      "y": -1.0695,
+      "z": 1.9469
+    },
+    "rotation_quat_wxyz": [
+      -0.172048,
+      0.738283,
+      0.19955,
+      0.620901
+    ],
+    "rotation_euler_xyz_deg": [
+      -106.371,
+      58.01,
+      108.69
+    ],
+    "focal_length_mm": 1310.66,
+    "principal_point_px": [
+      1026.28,
+      547.29
+    ],
+    "resolution_px": [
+      2048,
+      1088
+    ],
+    "radial_distortion": [
+      2.5e-07,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "index": 1,
+    "name": "Vero v2.2 (2149105)",
+    "camera_id": 2149105,
+    "position_m": {
+      "x": -2.3197,
+      "y": -2.1976,
+      "z": 1.9179
+    },
+    "rotation_quat_wxyz": [
+      0.724023,
+      0.218868,
+      0.634105,
+      -0.160619
+    ],
+    "rotation_euler_xyz_deg": [
+      -105.786,
+      57.984,
+      -79.126
+    ],
+    "focal_length_mm": 1286.93,
+    "principal_point_px": [
+      993.27,
+      552.06
+    ],
+    "resolution_px": [
+      2048,
+      1088
+    ],
+    "radial_distortion": [
+      2.6e-07,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "index": 2,
+    "name": "Vero v2.2 (2154859)",
+    "camera_id": 2154859,
+    "position_m": {
+      "x": 6.1077,
+      "y": 1.0065,
+      "z": 1.7962
+    },
+    "rotation_quat_wxyz": [
+      0.041359,
+      -0.794862,
+      0.022531,
+      0.60496
+    ],
+    "rotation_euler_xyz_deg": [
+      162.176,
+      -73.71,
+      160.634
+    ],
+    "focal_length_mm": 1344.39,
+    "principal_point_px": [
+      1015.89,
+      573.53
+    ],
+    "resolution_px": [
+      2048,
+      1088
+    ],
+    "radial_distortion": [
+      2.3e-07,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "index": 3,
+    "name": "Vero v2.2 (2155448)",
+    "camera_id": 2155448,
+    "position_m": {
+      "x": 6.0238,
+      "y": -0.6677,
+      "z": 1.7674
+    },
+    "rotation_quat_wxyz": [
+      -0.061199,
+      -0.754986,
+      -0.068205,
+      0.649307
+    ],
+    "rotation_euler_xyz_deg": [
+      -128.951,
+      -76.431,
+      -129.523
+    ],
+    "focal_length_mm": 1261.96,
+    "principal_point_px": [
+      1039.79,
+      562.55
+    ],
+    "resolution_px": [
+      2048,
+      1088
+    ],
+    "radial_distortion": [
+      2.8e-07,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "index": 4,
+    "name": "Vero v2.2 (71823)",
+    "camera_id": 71823,
+    "position_m": {
+      "x": 5.797,
+      "y": -2.0304,
+      "z": 1.7635
+    },
+    "rotation_quat_wxyz": [
+      -0.197901,
+      -0.750622,
+      -0.171415,
+      0.606645
+    ],
+    "rotation_euler_xyz_deg": [
+      -112.416,
+      -57.445,
+      -110.18
+    ],
+    "focal_length_mm": 1259.94,
+    "principal_point_px": [
+      1014.49,
+      557.47
+    ],
+    "resolution_px": [
+      2048,
+      1088
+    ],
+    "radial_distortion": [
+      2.8e-07,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "index": 5,
+    "name": "Vero v2.2 (72154)",
+    "camera_id": 72154,
+    "position_m": {
+      "x": -4.0931,
+      "y": 0.489,
+      "z": 1.9938
+    },
+    "rotation_quat_wxyz": [
+      0.001983,
+      0.746021,
+      -0.013913,
+      0.665774
+    ],
+    "rotation_euler_xyz_deg": [
+      168.312,
+      83.368,
+      -169.28
+    ],
+    "focal_length_mm": 1261.45,
+    "principal_point_px": [
+      1014.14,
+      575.21
+    ],
+    "resolution_px": [
+      2048,
+      1088
+    ],
+    "radial_distortion": [
+      2.7e-07,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "index": 6,
+    "name": "Vero v2.2 (72253)",
+    "camera_id": 72253,
+    "position_m": {
+      "x": -3.6211,
+      "y": 2.5998,
+      "z": 2.001
+    },
+    "rotation_quat_wxyz": [
+      0.283406,
+      0.705281,
+      -0.240035,
+      0.603857
+    ],
+    "rotation_euler_xyz_deg": [
+      102.863,
+      45.703,
+      -99.069
+    ],
+    "focal_length_mm": 1276.98,
+    "principal_point_px": [
+      1020.89,
+      549.44
+    ],
+    "resolution_px": [
+      2048,
+      1088
+    ],
+    "radial_distortion": [
+      2.6e-07,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "index": 7,
+    "name": "Vero v2.2 (72380)",
+    "camera_id": 72380,
+    "position_m": {
+      "x": 6.0917,
+      "y": 2.1302,
+      "z": 1.8087
+    },
+    "rotation_quat_wxyz": [
+      0.089487,
+      -0.757102,
+      0.073971,
+      0.642897
+    ],
+    "rotation_euler_xyz_deg": [
+      125.576,
+      -73.789,
+      124.306
+    ],
+    "focal_length_mm": 1276.83,
+    "principal_point_px": [
+      1026.09,
+      583.26
+    ],
+    "resolution_px": [
+      2048,
+      1088
+    ],
+    "radial_distortion": [
+      2.7e-07,
+      0.0,
+      0.0
+    ]
+  }
+]
